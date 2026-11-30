@@ -3,14 +3,7 @@
   "mcpServers": {
     "kataster-skallars-remote": {
       "type": "streamable-http",
-      "url": "https://mcp-kataster.aittorney.online/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth"
-          }
-        }
-      }
+      "url": "https://mcp-kataster.aittorney.online/mcp"
     }
   }
 }
