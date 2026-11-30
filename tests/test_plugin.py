@@ -127,7 +127,6 @@ def test_plugin_identity_and_oauth_transport():
     assert server == {
         "type": "streamable-http",
         "url": "https://mcp-kataster.aittorney.online/mcp",
-        "extensions": {"com.openai": {"auth": {"type": "oauth"}}},
     }
 
 
